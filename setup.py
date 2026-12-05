@@ -27,9 +27,6 @@ params = dict(
     long_description_content_type='text/x-rst',
     url='https://github.com/cherrypy/' + name,
     project_urls={
-        'Tidelift: funding':
-        'https://tidelift.com/subscription/pkg/pypi-magicbus'
-        '?utm_source=pypi-magicbus&utm_medium=referral&utm_campaign=pypi',
         'CI: GitHub':
         'https://github.com/cherrypy/magicbus/actions?'
         'query=workflow%3A%22Test+suite%22+branch%3Amain',
